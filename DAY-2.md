@@ -27,5 +27,16 @@ Initial MVP sketch diagram produced
 ## Afternoon Lunch Meeting
 Updated Trello
 Mark and Ilja complete CRUD actions for Posts
-Harry and Ryan being CRUD for Users
+Harry and Ryan tasked with implementing CRUD for Users
+
+## Retro
+Knowledge Share
+Mark and Ilja redid the PostsController and added new, create and show.
+Harry and Ryan added Users, new, create and show.
+
+### Feedback
+Harry commended for efforts to complete CI and CD outside of working hours. Diagramming really helped us do the User. Shout outs to Harry for being the first 'leader'. Good call on splitting the group between Posts and Users. Also Mark and Ilja recreating the PostsController was great. 
+
+### Prominent Existing Issues
+ Lack of compatibility between current branches noted and wish to check with coach beforehand on strategy to bring together.
 
